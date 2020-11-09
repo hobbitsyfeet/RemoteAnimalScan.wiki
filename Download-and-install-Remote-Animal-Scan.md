@@ -12,7 +12,8 @@
 
 Please note, this may change based on the system you have, please refer to the [tensorflow link below](https://www.tensorflow.org/install/source#gpu) for compatable versions.
 
-### Compile tf-ops for the networks
+### Compile sampling for the networks
+1. Check what version CUDA_PATH has as default (should be 10.0) But if you have different versions, update this path.
 1. Go to dependencies `cd ./dependencies` and compile the sampling by `bash tf_sampling_compile.sh`
 
 _**NOTE:**_
