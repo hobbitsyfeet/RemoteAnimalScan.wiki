@@ -10,8 +10,7 @@
 2. [Install Nvidia CUDA toolkit 10.0](https://developer.nvidia.com/cuda-10.0-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804)
 3. [Install CuDNN 7.4](https://developer.nvidia.com/cudnn-download-survey) 
 
-I always have trouble with this...
-Please note, this may change based on the system you have, please refer to the tensorflow link below.
+Please note, this may change based on the system you have, please refer to the [tensorflow link below](https://www.tensorflow.org/install/source#gpu) for compatable versions.
 
 ### Compile tf-ops for the networks
 1. Go to dependencies `cd ./dependencies` and compile the sampling by `bash tf_sampling_compile.sh`
