@@ -3,11 +3,7 @@ Welcome to the RemoteAnimalScan wiki!
 This will provide information and examples on each step of the workflow.
 _Please Not: This is currently being developed_
 
-## Download and install Remote Animal Scan
-##### 1. Download Python 3.6 or greater
-##### 2. Install the Remote Animal Scan requirements
-##### 3. Download and install Tensorflow and Nvidia CUDA toolkit
-##### 4. Compile Model requirements
+## [Download and install Remote Animal Scan](https://github.com/hobbitsyfeet/RemoteAnimalScan/wiki/Download-and-install-Remote-Animal-Scan)
 
 ## Create a dataset
 ##### 1. How to label
