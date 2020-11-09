@@ -5,10 +5,10 @@
 4. Tensorflow-gpu requirement (for building grpcio) `sudo apt-get install python3.7-dev`
 5. Install python packages `python -m pip install -r requirements.txt`
 
-### Nvidia CUDA toolkit (10.1 for Ubuntu 18.04) and CuDNN 7.6
+### Nvidia CUDA toolkit (10.0 for Ubuntu 18.04) and CuDNN 7.4
 1. Check your version `nvcc --version`
-2. [Install Nvidia CUDA toolkit 10.1](https://developer.nvidia.com/cuda-10.1-download-archive-base?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804)
-3. [Install CuDNN 7.6](https://developer.nvidia.com/cudnn-download-survey) 
+2. [Install Nvidia CUDA toolkit 10.0](https://developer.nvidia.com/cuda-10.0-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804)
+3. [Install CuDNN 7.4](https://developer.nvidia.com/cudnn-download-survey) 
 
 I always have trouble with this...
 Please note, this may change based on the system you have, please refer to the tensorflow link below.
