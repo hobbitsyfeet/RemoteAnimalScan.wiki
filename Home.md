@@ -5,7 +5,7 @@ _Please Not: This is currently being developed_
 
 ## [Download and install Remote Animal Scan](https://github.com/hobbitsyfeet/RemoteAnimalScan/wiki/Download-and-install-Remote-Animal-Scan)
 
-## Create a dataset
+## [Create a dataset](https://github.com/hobbitsyfeet/RemoteAnimalScan/wiki/Create-a-Dataset)
 ##### 1. How to label
 ##### 2. Label the data
 ##### 3. Tune pre-processing parameters
