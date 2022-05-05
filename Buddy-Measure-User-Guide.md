@@ -1,0 +1,49 @@
+Open the program in the folder sent to you. (Update)
+
+
+
+### Navigate the interface:
+
+***
+Input your name. This will be used to determine who labelled the data.
+
+Look at the File List tab. This is the list of all the files you will label. Double click them to open the files. Give the computer a few moments to load.
+
+![image](https://user-images.githubusercontent.com/11593824/166865043-440cc7eb-7521-477e-b8db-4243ca9c774b.png)
+
+
+After loading, an image will show up, a label will appear in the label list and Label Info will preview information about the selected label.
+Label List is a list of labels that are active on the selected image. You should only see one in that list for this experiment. If you have multiple or need to restart, Press _**``Delete``**_ in the Label Info and go to __**``Edit->New Label``**__ to start a new label. The label name and id are not important for this study since we use the file name as an identifier.
+
+
+Label Info will show the distance as you draw the label. Distance is the distance between the mouse and the last point you selected.
+_**``Preview``**_ will display a 3D pointcloud and the labels. Left click this window and drag to rotate, middle click to pan, and scroll to zoom in and out. You cannot edit on this window - only view. 
+
+Total Distance is the Euclidean distance between all of the points accumulated. Note: If you want the surface measurement, you can apply more frequent measurements between the first and final. This can be done by clicking along with the measure, or by clicking and dragging.
+
+There are 2 Modes: "Label" and "Edit". "Label" creates new points while edit will allow you to move the points you have already made. _**`E`**_ on the keyboard will toggle between these modes. Right-click a point to remove it. The cursor must be close enough to the point and must turn green to either edit or remove the point.
+
+![image](https://user-images.githubusercontent.com/11593824/166865320-1d9661f4-2687-4146-bb37-64e337bb4dbe.png)
+![image](https://user-images.githubusercontent.com/11593824/166865365-e745cfcc-e3b9-420a-b44a-ed7cd55b96f7.png)
+![image](https://user-images.githubusercontent.com/11593824/166865339-7ee36986-b027-407c-94c7-0dffc855101d.png)
+
+***
+
+
+### Experiment and instructions:
+
+After you have familiarized yourself with the tool, measure the forearm of the beautiful dog, Buddy. You will not know the true measurement of Buddy's forearm but will use the tool and this data to select the best measurements of his forearm. Please look at this example as a sample measurement, elbow to wrist:
+
+![Example](https://user-images.githubusercontent.com/11593824/166866688-0bf958d5-0003-4962-8a42-0af44bcb400b.png)
+
+When you complete the labelling, you must go _**`File->Export All`**_. This too will take a while, since it must load each image as a reference and export that information (I could make it better but I'd have to go back and change a few fundamentals) so for now you might need to wait a minute. 
+
+When exported, you fill find a .csv with your name in the folder where the application is. 
+
+Please send this to justin.petluk@uleth.ca
+
+
+
+
+
+
