@@ -10,6 +10,8 @@ _Please Not: This is currently being developed_
 ##### 2. Label the data
 ##### 3. Tune pre-processing parameters
 
+#### 4. [Measure with label tool]()
+
 ## Train a model
 ##### 1. Select the dataset you wish to train
 ##### 2. Train the dataset, and evaluate
