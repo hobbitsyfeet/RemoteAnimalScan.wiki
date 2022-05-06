@@ -1,5 +1,4 @@
-Open the program in the folder sent to you. (Update)
-
+Open the program in the folder sent to you.
 
 
 ### Navigate the interface:
