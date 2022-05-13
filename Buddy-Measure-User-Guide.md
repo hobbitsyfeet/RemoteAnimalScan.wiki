@@ -33,7 +33,11 @@ There are 2 Modes: "Label" and "Edit". "Label" creates new points while edit wil
 
 After you have familiarized yourself with the tool, measure the forearm of the beautiful dog, Buddy. You will not know the true measurement of Buddy's forearm but will use the tool and this data to select the best measurements of his forearm. Please look at this example as a sample measurement, elbow to wrist:
 
-![Example](https://user-images.githubusercontent.com/11593824/166866688-0bf958d5-0003-4962-8a42-0af44bcb400b.png)
+
+![Screenshot 2022-05-13 105142](https://user-images.githubusercontent.com/11593824/168331443-01ef8e25-4db1-4f57-b4a1-7370af30ddac.png)
+![Screenshot 2022-05-13 105158](https://user-images.githubusercontent.com/11593824/168331455-94274d75-2390-4fdc-a689-8884e9365095.png)
+
+
 ![B9781437703092000053_f005-03-97814377030922](https://user-images.githubusercontent.com/11593824/168329183-02c9ac6c-11fb-4ffc-9976-99be3f5a4595.jpg)
 
 
