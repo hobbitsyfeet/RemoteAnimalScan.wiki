@@ -34,6 +34,12 @@ There are 2 Modes: "Label" and "Edit". "Label" creates new points while edit wil
 After you have familiarized yourself with the tool, measure the forearm of the beautiful dog, Buddy. You will not know the true measurement of Buddy's forearm but will use the tool and this data to select the best measurements of his forearm. Please look at this example as a sample measurement, elbow to wrist:
 
 ![Example](https://user-images.githubusercontent.com/11593824/166866688-0bf958d5-0003-4962-8a42-0af44bcb400b.png)
+![B9781437703092000053_f005-03-97814377030922](https://user-images.githubusercontent.com/11593824/168329183-02c9ac6c-11fb-4ffc-9976-99be3f5a4595.jpg)
+
+
+![images](https://user-images.githubusercontent.com/11593824/168328659-9efa34ca-e319-436f-bf7e-7ed2f04a8353.jpg)
+
+
 
 When you complete the labelling, you must go _**`File->Export All`**_. This too will take a while, since it must load each image as a reference and export that information (I could make it better but I'd have to go back and change a few fundamentals) so for now you might need to wait a minute. 
 
