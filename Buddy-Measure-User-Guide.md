@@ -6,9 +6,26 @@ Open the program in the folder sent to you.
 ***
 Input your name. This will be used to determine who labelled the data.
 
-Look at the File List tab. This is the list of all the files you will label. Double click them to open the files. Give the computer a few moments to load.
+Next, you will select a file name and save the location for the data CSV. This will contain the information about this experiment, including points you made and your score.
+
+The image should load up automatically at the beginning.
+
+To label the data you will need to draw 2 points, one from the elbow, and another to the wrist of Buddy.
+You will need to do 2 measurements per image. When both measurements are made, you will press the **_Next_** button. This will show you your results.
+
+When you have completed 80% accuracy on at least 5 of the images, you will enter the testing phase of the project. 
+
+The testing phase will not show you your results. You will continue labelling 2 measurements until the pop-up tells you that you are done.
+
+When you are done, you can exit the program. You should not exit the program until you complete the program.
+
+Look at the File List tab. This is the list of all the files you will label. Double-click them to open the files. Give the computer a few moments to load.
+
+***
+This will be greyed out during the experiment.
 
 ![image](https://user-images.githubusercontent.com/11593824/166865043-440cc7eb-7521-477e-b8db-4243ca9c774b.png)
+***
 
 
 After loading, an image will show up, a label will appear in the label list and Label Info will preview information about the selected label.
